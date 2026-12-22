@@ -173,6 +173,7 @@ port-forwarded.
 
 | Symptom | Cause |
 |---|---|
+| **The desktop app connects to nothing** | On macOS, check the app is on in System Settings > Privacy & Security > Local Network. It asks the first time it opens, and says so at every start if it's off. |
 | **Tiles connect but preview stays dark** | `publicHost` is wrong or unreachable, or the switcher's stream key isn't its Overseer device id. |
 | **A stream arrives but no tile shows it** | Stream key ≠ device id. |
 | **"device does not support remote streaming config"** | That model can't be configured remotely. Use `Streaming.xml`. |

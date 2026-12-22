@@ -21,6 +21,11 @@ mode = "env"
 ATEM_OVERSEER_PORT = "{port}"
 ATEM_OVERSEER_HOST = "{host}"
 
+# Checked at launch; macOS asks the first time.
+[[permission]]
+kind = "local-network"
+why = "Without it, Atem Overseer cannot connect to any ATEM on your network."
+
 # Palette mirrored from Atem Overseer's web UI (near-black + BMD blue accent).
 [app.theme]
 bg = "#08090b"
