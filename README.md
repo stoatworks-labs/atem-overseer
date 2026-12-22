@@ -88,15 +88,15 @@ Behind each tile's ⚙ (gear):
 
 ## Download
 
-**[v0.3.12](https://github.com/stoatworks-labs/atem-overseer/releases/tag/v0.3.12)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.3.13](https://github.com/stoatworks-labs/atem-overseer/releases/tag/v0.3.13)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image | [`atem-overseer-0.3.12-macos-universal.dmg`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.12/atem-overseer-0.3.12-macos-universal.dmg) | 93 MB |
-| Universal (Apple Silicon + Intel) · .pkg installer | [`atem-overseer-0.3.12-macos-universal.pkg`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.12/atem-overseer-0.3.12-macos-universal.pkg) | 93 MB |
+| Universal (Apple Silicon + Intel) · .dmg disk image | [`atem-overseer-0.3.13-macos-universal.dmg`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.13/atem-overseer-0.3.13-macos-universal.dmg) | 93 MB |
+| Universal (Apple Silicon + Intel) · .pkg installer | [`atem-overseer-0.3.13-macos-universal.pkg`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.13/atem-overseer-0.3.13-macos-universal.pkg) | 93 MB |
 
 </details>
 
@@ -105,7 +105,7 @@ Behind each tile's ⚙ (gear):
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`Atem.Overseer_0.3.12_x64-setup.exe`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.12/Atem.Overseer_0.3.12_x64-setup.exe) | 32 MB |
+| x64 · .exe installer | [`Atem.Overseer_0.3.13_x64-setup.exe`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.13/Atem.Overseer_0.3.13_x64-setup.exe) | 32 MB |
 
 </details>
 
@@ -114,8 +114,8 @@ Behind each tile's ⚙ (gear):
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`Atem.Overseer_0.3.12_amd64.deb`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.12/Atem.Overseer_0.3.12_amd64.deb) | 60 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`Atem.Overseer-0.3.12-1.x86_64.rpm`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.12/Atem.Overseer-0.3.12-1.x86_64.rpm) | 61 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`Atem.Overseer_0.3.13_amd64.deb`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.13/Atem.Overseer_0.3.13_amd64.deb) | 61 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`Atem.Overseer-0.3.13-1.x86_64.rpm`](https://github.com/stoatworks-labs/atem-overseer/releases/download/v0.3.13/Atem.Overseer-0.3.13-1.x86_64.rpm) | 61 MB |
 
 </details>
 
